@@ -416,13 +416,17 @@
         "uuid": "5ff324e0-6b94-42cd-8766-730636b2c765"
       }
     ],
-    "used_designators": "U1,#PWR1,J1",
+    "used_designators": "R2-57,J4,J7,D1-10,#PWR5-22,Q1-11,C3-4",
     "variants": []
   },
   "sheets": [
     [
       "5ff324e0-6b94-42cd-8766-730636b2c765",
       "Stammblatt"
+    ],
+    [
+      "d7280dfc-1ea6-4915-94ae-643db70cd20f",
+      "LED Matrix"
     ]
   ],
   "text_variables": {},
