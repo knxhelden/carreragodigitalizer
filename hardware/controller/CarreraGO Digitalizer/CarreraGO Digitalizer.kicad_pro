@@ -366,14 +366,38 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Device",
+          "name": "Sim.Device",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Beschreibung",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
-      "sort_field": "Referenz"
+      "sort_field": "Reference"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -416,7 +440,7 @@
         "uuid": "5ff324e0-6b94-42cd-8766-730636b2c765"
       }
     ],
-    "used_designators": "R2-57,J4,J7,D1-10,#PWR5-22,Q1-11,C3-4",
+    "used_designators": "#PWR31-32,R62-64,Q12",
     "variants": []
   },
   "sheets": [
@@ -427,6 +451,10 @@
     [
       "d7280dfc-1ea6-4915-94ae-643db70cd20f",
       "LED Matrix"
+    ],
+    [
+      "5efa9999-5d0c-416b-8c9c-14deea03d03a",
+      "Visualization"
     ]
   ],
   "text_variables": {},
